@@ -2,6 +2,7 @@
 Dependencies: pandas, numpy, scikit-learn, scipy, xlrd, openpyxl, lxml.
 Run with --replay to reproduce from the included frozen, derived panels.
 """
+
 import pandas as pd, numpy as np, json, hashlib, pathlib, warnings, sys
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -9,12 +10,15 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, balanced_accuracy_score, log_loss, confusion_matrix, roc_auc_score
 from sklearn.impute import SimpleImputer
+
 warnings.filterwarnings('ignore',category=FutureWarning)
 ROOT=pathlib.Path(__file__).resolve().parent
 OUT=ROOT/'results'; OUT.mkdir(exist_ok=True)
 ASOF=pd.Timestamp('2026-12-18')
 START=pd.Timestamp('1993-01-01')
+
 def raw(name): return ROOT/name
+
 def read_horizon(file):
     d=pd.read_excel(raw(file),sheet_name='Forecasts',header=None)
     a=d.iloc[3:].copy(); a.columns=d.iloc[2].tolist()
@@ -22,10 +26,13 @@ def read_horizon(file):
     a=a.dropna(subset=['date']).set_index('date')
     cols=[c for c in a.columns if isinstance(c,str) and (c=='t' or c.startswith('t+') or c.startswith('t-'))]
     return a[cols].apply(pd.to_numeric,errors='coerce')
+
 def hz(h): return 't' if h==0 else f't{h:+d}'
+
 def half_target(q):
     # first June or December quarter strictly following the vintage quarter
     return q+(1 if q.quarter in (1,3) else 2)
+
 def historical():
     inf=read_horizon('underlying.xls'); gdp=read_horizon('gdp.xls'); ur=read_horizon('unemployment.xls')
     result=[]
@@ -45,6 +52,7 @@ def historical():
                   observed_gdp=100*(np.prod(1+np.array([gdp.loc[dg].get(hz(k),np.nan) for k in range(-5,-1)])/100)-1)))
                 break
     return pd.DataFrame(result)
+
 def recent():
     sheets={s:pd.read_excel(raw('archive.xlsx'),sheet_name=s,header=None) for s in ['TMI','RGDP','UR']}
     def parse(d):
@@ -66,6 +74,7 @@ def recent():
                          inflation=vals[0],gdp=vals[1],unemployment=vals[2],source='RBA SMP Forecast Archive',fallback=0,inflation_vintage=dt,gdp_vintage=dt,unemployment_vintage=dt,
                          observed_inflation=observed[dt.strftime('%Y-%m')][0],observed_gdp=observed[dt.strftime('%Y-%m')][1],observed_unemployment=observed[dt.strftime('%Y-%m')][2]))
     return pd.DataFrame(rows)
+
 def decisions():
     r=pd.read_html(raw('decision.html'))[0].iloc[:,:3];r.columns=['effective_date','change','rate']
     r['effective_date']=pd.to_datetime(r.effective_date,format='%d %b %Y',errors='coerce')
@@ -77,6 +86,7 @@ def decisions():
     chk=r[r.effective_date>=START];assert np.allclose(chk.prior_rate.iloc[1:],chk.rate.iloc[:-1],atol=1e-6)
     r['action']=np.select([r.change<0,r.change>0],['cut','hike'],default='hold')
     return r
+
 REPLAY='--replay' in sys.argv
 if REPLAY:
     v=pd.read_csv(OUT/'forecast_vintages.csv',parse_dates=['vintage','available'])
@@ -126,14 +136,17 @@ else:
         monthly.append({**x,'label_end':end,'cut_count':count,'class':str(min(count,5)) if count is not None else None,
                         'monthly_meetings':len(cur),'monthly_net_change':cur.change.sum()})
     mth=pd.DataFrame(monthly);mth.to_csv(OUT/'monthly_panel.csv',index=False)
+
 POL=['rate','rate_change_6m','cuts_6m','hikes_6m']
 MAC=POL+['inflation','gdp','unemployment','ur_change_12m','inflation_delta','gdp_delta','unemployment_delta']
 CORE=POL+['inflation','gdp','unemployment','ur_change_12m']
 OBS=POL+['observed_inflation','observed_gdp','observed_unemployment','observed_ur_change']
+
 def estimator(name):
     if name=='forest':
         return make_pipeline(SimpleImputer(strategy='median'),RandomForestClassifier(n_estimators=300,max_depth=4,min_samples_leaf=12,random_state=173,n_jobs=2))
     return make_pipeline(SimpleImputer(strategy='median'),StandardScaler(),LogisticRegression(C=0.25,max_iter=2000))
+
 def predict(train,test,label,classes,name,cols):
     if name=='frequency':
         # Laplace smoothing to prevent zero-probability categories
@@ -152,11 +165,15 @@ def predict(train,test,label,classes,name,cols):
     mod=estimator(name);mod.fit(train[cols],train[label])
     p=mod.predict_proba(test[cols]);p=pd.DataFrame(p,columns=mod.classes_).reindex(columns=classes,fill_value=0).to_numpy()
     p=np.maximum(p,1e-6);return p/p.sum(axis=1,keepdims=True)
+
 MODELS={'frequency':[], 'policy_only':POL,'core':CORE,'macro':MAC,'forest':MAC,'observed':OBS}
+
 ANNUAL_MODELS={**MODELS,'ordinal_policy':POL,'ordinal_core':CORE,'ordinal_observed':OBS}
+
 def brier(y,p,cls):
     one=np.eye(len(cls))[[cls.index(c) for c in y]]
     return np.mean(np.sum((one-p)**2,axis=1))
+
 def metric(data,classes,label):
     p=data[['p_'+c for c in classes]].to_numpy();y=data[label].astype(str).to_list()
     pred=np.array(classes)[p.argmax(axis=1)]
@@ -168,6 +185,7 @@ def metric(data,classes,label):
                 log_loss=log_loss(y,p,labels=classes),multiclass_brier=brier(y,p,classes),
                 cut_brier=np.mean((event-pe)**2),cut_auc=roc_auc_score(event,pe) if len(set(event))==2 else None,
                 actual_any_cut=float(event.mean()),mean_pred_any_cut=float(pe.mean()))
+
 def walk(df,label,classes,date_col,annual=False):
     results=[]
     for year in range(2003,2027):
@@ -192,12 +210,14 @@ def walk(df,label,classes,date_col,annual=False):
             sel=df2[df2[date_col].between(pd.Timestamp(a),pd.Timestamp(b),inclusive='left')]
             if len(sel):report.append(dict(model=name,period=period,**metric(sel,classes,label)))
     return res,pd.DataFrame(report)
+
 mc=['cut','hike','hold'];ac=['0','1','2','3','4','5']
 mo,mm=walk(m,'action',mc,'effective_date')
 ao,am=walk(mth,'class',ac,'origin',True)
 mm.to_csv(OUT/'meeting_metrics.csv',index=False);am.to_csv(OUT/'annual_metrics.csv',index=False)
 # Model ranking using only pre-2019 out-of-sample log loss; later years are diagnostic holdout.
 selection={}
+
 for label,metrics in [('next decision',mm),('12 months',am)]:
     best=metrics[metrics.period=='development'].sort_values('log_loss').iloc[0]
     hold=metrics[(metrics.period=='final')&(metrics.model==best.model)].iloc[0]
@@ -206,6 +226,7 @@ for label,metrics in [('next decision',mm),('12 months',am)]:
 # Next decision/current 12-month horizon using only matured outcomes
 current=current_snapshot if REPLAY else pd.DataFrame([features(ASOF)])
 forecast=[]
+
 for annual,df,label,classes in [(False,m,'action',mc),(True,mth,'class',ac)]:
     train=df[df[label].notna()].copy()
     if annual:train=train[train.label_end<=ASOF]
@@ -218,6 +239,7 @@ for annual,df,label,classes in [(False,m,'action',mc),(True,mth,'class',ac)]:
 f=pd.DataFrame(forecast);f.to_csv(OUT/'forecast.csv',index=False)
 current.to_csv(OUT/'current_features.csv',index=False)
 # Calibration bins for each out-of-sample model, deliberately separate from training
+
 def cal(o,classes,label,dest):
     z=o.copy();z['p_any']=z.p_cut if label=='action' else 1-z.p_0
     z['event']=(z[label]=='cut').astype(int) if label=='action' else (z[label]!='0').astype(int)
@@ -226,6 +248,7 @@ def cal(o,classes,label,dest):
 cal(mo,mc,'action','meeting_calibration.csv');cal(ao,ac,'class','annual_calibration.csv')
 # Full final-model coefficients, standardized
 coeff=[]
+
 for annual,df,label in [(False,m,'action'),(True,mth,'class')]:
     tr=df[df[label].notna()]
     for name,cols in [('core',CORE),('macro',MAC),('policy_only',POL)]:
@@ -239,6 +262,7 @@ meta=dict(asof=str(ASOF.date()),decisions=len(m),actions=m.action.value_counts()
           start_vintage=str(v.vintage.min()),end_vintage=str(v.vintage.max()),fallbacks=int(v.fallback.sum()),
           max_age=int(m.vintage_age.max()),source_hashes=hashes,features=MAC)
 (OUT/'metadata.json').write_text(json.dumps(meta,indent=2))
+
 print(json.dumps(meta,indent=2))
 print('\nMeeting metrics\n',mm[mm.period=='all'].to_string(index=False))
 print('\nAnnual metrics\n',am[am.period=='all'].to_string(index=False))
