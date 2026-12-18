@@ -1,14 +1,17 @@
 """Out-of-sample probability calibration and block-resampling sensitivity."""
+
 import numpy as np,pandas as pd
 from pathlib import Path
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
 from sklearn.linear_model import LogisticRegression
 from scipy.special import logit
+
 R=Path(__file__).parent/'results'
 o=pd.read_csv(R/'meeting_oos.csv',parse_dates=['effective_date'])
 o=o[o.model=='policy_only_expanding'].copy()
 o['event']=(o.action=='cut').astype(int)
+
 def calibrator(z):
     return LogisticRegression(C=1,max_iter=2000).fit(logit(z.p_cut.to_numpy()).reshape(-1,1),z.event)
 tr=o[o.effective_date<'2019'];te=o[o.effective_date>='2019'].copy()
@@ -19,6 +22,7 @@ pd.DataFrame([dict(training='2003–2018 OOS',testing='2019–2026 OOS',n=len(te
 te.to_csv(R/'calibration_holdout.csv',index=False)
 d=pd.read_csv(R/'decision_panel.csv',parse_dates=['effective_date']);x=pd.read_csv(R/'current_features.csv');pol=['rate','rate_change_6m','cuts_6m','hikes_6m']
 rng=np.random.default_rng(219); years=np.arange(1993,2027); out=[]
+
 for i in range(500):
     # Circular 3-year moving blocks, preserve within-cycle dependency approximately.
     starts=rng.integers(0,len(years),size=12); yy=np.concatenate([years[(a+np.arange(3))%len(years)] for a in starts])[:len(years)]
@@ -29,6 +33,7 @@ b=pd.DataFrame(out);b.to_csv(R/'block_bootstrap.csv',index=False);b[['cut','hike
 print(pd.read_csv(R/'calibration_diagnostic.csv').to_string(index=False));print(b[['cut','hike','hold']].quantile([.025,.5,.975]))
 # Score the user-specific event (two to four cuts) separately from the full distribution.
 rows=[]
+
 from sklearn.metrics import roc_auc_score
 for f,date,y,prefix in [('annual_oos.csv','origin','class','p_'),('schedule_oos.csv','origin','count','p')]:
     q=pd.read_csv(R/f)
@@ -37,4 +42,5 @@ for f,date,y,prefix in [('annual_oos.csv','origin','class','p_'),('schedule_oos.
     for model,z in q.groupby('model'):
         for phase,v in [('all',z),('development',z[z[date]<'2019']),('final',z[z[date]>='2019'])]:
             rows.append(dict(horizon='next 8 meetings' if 'meetings' in q else '12 months',model=model,period=phase,n=len(v),brier=float(np.mean((v.event-v.p)**2)),auc=roc_auc_score(v.event,v.p),actual_frequency=v.event.mean(),mean_probability=v.p.mean()))
+
 pd.DataFrame(rows).to_csv(R/'two_to_four_metrics.csv',index=False)
