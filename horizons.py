@@ -1,4 +1,5 @@
 """Additional schedule-normalised forecasts and uncertainty checks. Run after model.py."""
+
 import pandas as pd,numpy as np,json
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import make_pipeline
@@ -7,6 +8,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import log_loss,roc_auc_score,accuracy_score
 from scipy.stats import norm
 from pathlib import Path
+
 R=Path(__file__).parent/'results'
 d=pd.read_csv(R/'decision_panel.csv',parse_dates=['effective_date','origin','vintage','available'])
 m=pd.read_csv(R/'monthly_panel.csv',parse_dates=['origin','label_end'])
@@ -18,6 +20,7 @@ CORE=POL+['inflation','gdp','unemployment','ur_change_12m']
 OBS=POL+['observed_inflation','observed_gdp','observed_unemployment','observed_ur_change']
 # Features measured at the month end (or 18 December forecast origin), eight future decisions.
 # Includes monthly origins, matches the schedule rather than assuming 11 historic meetings/year.
+
 def make_target(n):
     df=m.copy()
     end=[];ct=[]
@@ -27,6 +30,7 @@ def make_target(n):
         ct.append(min(int((z.action=='cut').sum()),5) if len(z)==n else np.nan)
     df['end']=end;df['count']=ct
     return df
+
 def probability(train,test,cols,mode,n):
     cls=list(range(min(n,5)+1))
     if mode=='frequency':
@@ -46,6 +50,7 @@ def probability(train,test,cols,mode,n):
     p=np.maximum(p,1e-6);return p/p.sum(axis=1,keepdims=True)
 models={'frequency':([], 'frequency'),'policy':(POL,'multinomial'),'core':(CORE,'multinomial'),'observed':(OBS,'multinomial'),'ordinal_policy':(POL,'ordinal'),'ordinal_core':(CORE,'ordinal'),'ordinal_observed':(OBS,'ordinal')}
 forecast=[];metrics=[];allpred=[]
+
 for n in [2,4,6,8]:
     df=make_target(n);cls=list(range(min(n,5)+1))
     for name,(cols,mode) in models.items():
@@ -74,11 +79,13 @@ pd.concat(allpred,ignore_index=True).to_csv(R/'schedule_oos.csv',index=False)
 # Non-overlapping calendar-year frequency with Wilson 95% interval for each event.
 years=d.groupby(d.effective_date.dt.year).action.agg(cuts=lambda x:(x=='cut').sum(),decisions='size').reset_index(names='year')
 years.to_csv(R/'calendar_year_counts.csv',index=False)
+
 def wilson(k,n):
     z=norm.ppf(.975);p=k/n;den=1+z*z/n
     mid=(p+z*z/(2*n))/den;half=z*np.sqrt(p*(1-p)/n+z*z/(4*n*n))/den
     return mid-half,mid+half
 base=[]
+
 for name,event in [('none',years.cuts==0),('any',years.cuts>=1),('two_or_more',years.cuts>=2),('two_to_four',years.cuts.between(2,4)),('four_or_more',years.cuts>=4)]:
     k=int(event.sum());n=len(years);lo,hi=wilson(k,n);base.append(dict(event=name,k=k,n=n,frequency=k/n,wilson_low=lo,wilson_high=hi))
 pd.DataFrame(base).to_csv(R/'calendar_frequency_intervals.csv',index=False)
