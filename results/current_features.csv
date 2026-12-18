@@ -1,0 +1,2 @@
+origin,rate,rate_change_6m,cuts_6m,hikes_6m,vintage,available,target,horizon,vintage_age,inflation,gdp,unemployment,inflation_delta,gdp_delta,unemployment_delta,ur_change_12m,observed_inflation,observed_gdp,observed_unemployment,observed_ur_change
+2026-12-18,4.85,0.5,0,2,2026-11-01,2026-11-30,2027Q2,2,18,3.5,1.6,4.8,0.20000000000000018,0.20000000000000018,0.2999999999999998,0.39999999999999947,3.6,2.1,4.4,0.20000000000000018

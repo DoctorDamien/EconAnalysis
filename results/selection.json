@@ -1,0 +1,16 @@
+{
+  "next decision": {
+    "selected": "policy_only_expanding",
+    "development_logloss": 0.5882050394994848,
+    "holdout_logloss": 0.7468761656132228,
+    "holdout_cut_brier": 0.09738028740910654,
+    "holdout_cut_auc": 0.6932707355242567
+  },
+  "12 months": {
+    "selected": "frequency_expanding",
+    "development_logloss": 1.5308702840278798,
+    "holdout_logloss": 1.4534417560277761,
+    "holdout_cut_brier": 0.2605528578819603,
+    "holdout_cut_auc": 0.10668604651162791
+  }
+}

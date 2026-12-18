@@ -1,0 +1,36 @@
+{
+  "asof": "2026-12-18",
+  "decisions": 369,
+  "actions": {
+    "hold": 283,
+    "hike": 45,
+    "cut": 41
+  },
+  "monthly": 408,
+  "matured_annual": 395,
+  "vintages": 142,
+  "start_vintage": "1991-03-01 00:00:00",
+  "end_vintage": "2026-11-01 00:00:00",
+  "fallbacks": 0,
+  "max_age": 160,
+  "source_hashes": {
+    "underlying.xls": "b8418256ad9d53daef0d6a95eb3e13683e311eedcceabebcfa6b09b74074681c",
+    "gdp.xls": "683011d2ae7199e4029b208035d7550708fa136a6410fc9b3693d8ba9b99982d",
+    "unemployment.xls": "ecca714511d73eff9c2d8b11533df19d8575b04293005ad6ffb09bf6d3d17fc1",
+    "archive.xlsx": "29fae0840dae5a3b0f33d3e6ba36414465f0749179db4737bc02c39112d48f74",
+    "decision.html": "b811a67618199583aae13709c8600ca3e51b5b9cab556b530171c7cfa6558c74"
+  },
+  "features": [
+    "rate",
+    "rate_change_6m",
+    "cuts_6m",
+    "hikes_6m",
+    "inflation",
+    "gdp",
+    "unemployment",
+    "ur_change_12m",
+    "inflation_delta",
+    "gdp_delta",
+    "unemployment_delta"
+  ]
+}
