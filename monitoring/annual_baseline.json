@@ -1,0 +1,17 @@
+{
+  "issued_date": "2026-12-18",
+  "model": "unconditional eight-meeting empirical count baseline",
+  "target": "2027 calendar year, assuming eight meetings and no additional decisions; approximation, score against actual calendar total separately",
+  "probability_two_to_four": 0.2679900744416872,
+  "probability_by_count": {
+    "0": 0.575682382133995,
+    "1": 0.141439205955335,
+    "2": 0.1439205955334987,
+    "3": 0.1017369727047146,
+    "4": 0.0223325062034739,
+    "5": 0.0148883374689826
+  },
+  "count_5": "five or more",
+  "training_n": 397,
+  "note": "Bank point forecasts cannot be scored with probability metrics; score absolute error on stated figures. Effective dates used to define calendar year."
+}

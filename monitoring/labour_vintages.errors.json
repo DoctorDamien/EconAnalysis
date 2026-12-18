@@ -1,0 +1,142 @@
+[
+  {
+    "reference_period": "2020-01",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jan-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2020-07",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jul-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2020-08",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/aug-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2020-09",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/sep-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2020-10",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2020-11",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2020-12",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/dec-2020",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-01",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jan-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-02",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/feb-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-03",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/mar-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-04",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/apr-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-05",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/may-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-06",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jun-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-07",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jul-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-08",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/aug-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-09",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/sep-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-10",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/oct-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-11",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2021-12",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/dec-2021",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-01",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jan-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-02",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/feb-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-03",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/mar-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-04",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/apr-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-05",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/may-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-06",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jun-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-07",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/jul-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2022-08",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/aug-2022",
+    "error": "Unsupported table schema"
+  },
+  {
+    "reference_period": "2026-04",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/apr-2026",
+    "error": "Unsupported table schema"
+  }
+]

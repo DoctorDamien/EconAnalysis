@@ -1,0 +1,6 @@
+institution,source_publication,recorded_date,target_year,first_cut_month,cuts_count,net_easing_bp,end_cash_rate_pct,source_url,notes
+CBA,2026-12,2026-12-18,2027,2027-08,2.0,50.0,4.35,https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-domestic-view.html,August and November cuts; report references market pricing on 2 December
+Westpac,2026-12-08,2026-12-18,2027,2027-08,,,,https://www.westpaciq.com.au/economics/2026/12/rba-decision-8-december-2026,First cut August; separate November forecast table for year-end cash rate
+Westpac,2026-11,2026-12-18,2027,,,50.0,4.35,https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/11/WestpacMarketOutlookNovember2026.pdf,Quarter-end rate path 4.85 4.85 4.60 4.35; net easing not necessarily count
+ANZ,2026-12,2026-12-18,2027,2027-06,2.0,,,https://www.anz.com.au/bluenotes/2026/dec/rba-rate-relief-on-the-horizon-angala/,June and August cuts; exact page publication date metadata inconsistent so month only
+NAB,2026-12-14,2026-12-18,2027,2027-05,4.0,100.0,3.85,https://www.nab.com.au/news/economy-markets/rba-watch--expecting-an-earlier-start-to-the-easing-cycle,100bp easing; four 25bp cuts implied; end rate calculated from 4.85

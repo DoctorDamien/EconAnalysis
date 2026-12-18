@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "369 unique dated decision rows": true,
+    "prior rate continuity": true,
+    "action signs agree": true,
+    "features have no future vintage": true,
+    "monthly count labels independently reconstructed": true,
+    "meeting training cutoffs before all evaluated decisions": true,
+    "annual labels known by cutoff": true,
+    "meeting probabilities normalised": true,
+    "annual probabilities normalised": true,
+    "schedule 2 probabilities normalised": true,
+    "schedule 2 targets reconstructed": true,
+    "schedule 4 probabilities normalised": true,
+    "schedule 4 targets reconstructed": true,
+    "schedule 6 probabilities normalised": true,
+    "schedule 6 targets reconstructed": true,
+    "schedule 8 probabilities normalised": true,
+    "schedule 8 targets reconstructed": true,
+    "each model covers 256 decisions": true,
+    "calibrated probabilities normalise": true
+  },
+  "scores": {
+    "fixed_2019_policy": {
+      "n": 80,
+      "logloss": 0.7373003966268318,
+      "cut_brier": 0.09782119959903048,
+      "cut_auc": 0.7660406885758999
+    },
+    "fixed_2019_frequency": {
+      "n": 80,
+      "logloss": 0.9280489535931935,
+      "cut_brier": 0.09984401388628258,
+      "cut_auc": 0.5
+    },
+    "policy_all": {
+      "n": 256,
+      "logloss": 0.6197513780356916,
+      "cut_brier": 0.08550275935685572,
+      "cut_auc": 0.7333009865760958
+    },
+    "policy_holdout": {
+      "n": 80,
+      "logloss": 0.7132620056848442,
+      "cut_brier": 0.09753715645555153,
+      "cut_auc": 0.6776212832550861
+    },
+    "transition_all": {
+      "n": 256,
+      "logloss": 0.6363100617262747,
+      "cut_brier": 0.09051947027306381,
+      "cut_auc": 0.5928351932718745
+    },
+    "transition_holdout": {
+      "n": 80,
+      "logloss": 0.720272338244806,
+      "cut_brier": 0.09772754348730221,
+      "cut_auc": 0.5508607198748043
+    },
+    "paired_policy_minus_frequency_logloss": {
+      "mean": -0.09757410065908449,
+      "percentile_95": [
+        -0.20446177890642314,
+        -0.00579879864123322
+      ],
+      "block_years": 3,
+      "resamples": 2000
+    }
+  },
+  "raw_forecast": {
+    "cut": 0.020409017102498116,
+    "hike": 0.2406055431279054,
+    "hold": 0.7389854397695964
+  },
+  "coherent_binary_calibration": {
+    "cut": 0.03564850488199371,
+    "hike": 0.23686244493877043,
+    "hold": 0.7274890501792358
+  },
+  "limitations": [
+    "Same underlying datasets as v1; independent implementation review, not a third-party audit.",
+    "Historical forecasts proxy internal knowledge; full first-release vintage dataset missing.",
+    "Annual targets overlap and effective sample is smaller than number of monthly windows.",
+    "Fixed holdout model and rolling refit answer distinct questions.",
+    "Binary calibration redistributes non-cut mass proportionally; hike/hold calibration not separately validated."
+  ]
+}

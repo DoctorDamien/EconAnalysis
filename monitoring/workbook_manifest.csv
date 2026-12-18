@@ -1,0 +1,63 @@
+filename,sha256,size_bytes,sheets,status
+BMsa-raw1.xls,2dee557c3282086a205d6e3a2eeb10a4b4dc7b1f1ab9875e267b03d26a945501,172032,Contents | BMsa Raw,selected vintage tests
+BMsa-raw2.xls,83655e82e10b895920780b39e4cf57e8d870fe322e4c8a541efa90137ab62bda,747008,Contents | BMsa Raw,selected vintage tests
+BOPnsa-raw1.xls,cf99f9346eaed8441c099806a5aabd55caa818f8140ef1e87a74b53a52a9ea57,32256,Contents | BOPnsa Raw,inventory only; release dating and definitions require validation
+BOPnsa-raw2.xls,fa500e2669a3f09944c56355af431497ab9c6b411875089ec4bd867501660271,40448,Contents | BOPnsa Raw,inventory only; release dating and definitions require validation
+BOPsa-raw3.xls,45511985be92a6cd9006e94cfaed02cead7b2b18663621ab867cd11f2f4e17cf,175104,Contents | BOPsa Raw,inventory only; release dating and definitions require validation
+Balance_raw.xlsx,0a2c267c398b1e3f2d07dca04afadb6c58c564e4a483a49ff64e704a8f174a42,34467,Contents | Balance | MYEFO | FBO | Headline,inventory only; release dating and definitions require validation
+CDnsa-raw1.xls,9bd557f16057c58a2b3ad7e941abcaee7e6d586225af818db1925d778a0fd4ec,93696,Contents | CDnsa Raw,inventory only; release dating and definitions require validation
+CDnsa-raw2.xls,e90e89b06d72cc0e15c3c50a7440ba795b79fbdd80da506320f7de9188b3687f,536576,Contents | CDnsa Raw_1 | CDnsa Raw_2 | CDnsa Raw_3,inventory only; release dating and definitions require validation
+CDnsa-raw3.xls,d21f3e19bfd35857f99c8c321d0109582bce10bf121f8175d6f78cff6cd39756,758272,Contents | CDnsa Raw,inventory only; release dating and definitions require validation
+CPI-raw.xls,08dcfe1c412cec61a0c38916af151fc1d1e405c12ac1a8f52780450a8a90782d,334848,Content | CPI Raw,selected vintage tests
+CPI_raw.xlsx,a94f95ef98db2f8780ab77be2ff82809eab2aca1274bddfd42a67fe0f4199906,10329,Sheet1 | Sheet2 | Sheet3,inventory only; release dating and definitions require validation
+CUnsa-raw1.xls,d44001b703990ee369427f64b449c190b3dbc79f194dde4cceeecb546c32f5eb,69120,Contents | N&Cnsa Raw,inventory only; release dating and definitions require validation
+CUnsa-raw2.xls,eba18b69c6288d08dda1c05156840ec2b016281713b80d1966b398eb7a9888c6,598528,Contents | N&C|CUnsa Raw_1 | CUnsa Raw_2 | CUnsa Raw_3,inventory only; release dating and definitions require validation
+CUnsa-raw3.xls,dbdd5d64d9926f7e8133d37fdc336b5f1ae8eb6678ad5fcee577893006ba3885,1012224,Contents | CUnsa Raw,inventory only; release dating and definitions require validation
+Commonwealth-Interest-Liability_raw.xlsx,dfd52b1c69e367e4efb792c6d2d444f3851344a7d3673981a3c857ee019a4cb6,27097,Contents | Interest Liab - Commonwealth,inventory only; release dating and definitions require validation
+Direct-Taxation_raw.xlsx,69c72eee1273f984d2ff45f4b35d42d57b3732ddb4a09110001c44a5f236ab45,47863,Contents | Direct Taxation,inventory only; release dating and definitions require validation
+EMPnsa-raw-M.xls,0938176ff4b62c8e5fd9f4626ece42584ad4186636b54433d87d9ca807b08f6e,1453056,Contents | EMPnsa Raw_1 | EMPnsa Raw_2 | EMPnsa Raw_3,inventory only; release dating and definitions require validation
+EMPnsa-raw-Q.xls,486e4fb8bd53ca86e81ca9c1cab6fdee7f3c8ddd1f91fb7c26fa4365b5e62cab,58368,Contents | EMPnsa Raw,inventory only; release dating and definitions require validation
+EMPsa-raw-M.xls,fbec4e349822621ee3bb4e18f54b85acd1b0817ab91c413a03afb8779fb0d816,1173504,Contents | EMPsa Raw_1 | EMPsa Raw_2,selected vintage tests
+EMPsa-raw-Q.xls,bc2a1ab217286d6d657b1d5e8aa2c6a88d639f9592e76033a7770f1bbe0c8b4d,79872,Contents | EMPsa Raw | TLFsa Raw | UPsa Raw,inventory only; release dating and definitions require validation
+Expenditure_by_EconomicClass.xlsx,407cd60622b85964a0d644dff3d740402f1d5947e97d5848e530c05c74d7a272,36880,Contents | Goods and Services Expenditure | Capital Expenditure | Transfer Payments,inventory only; release dating and definitions require validation
+Expenditure_raw.xlsx,674af4c6c8e87705eba822333936b1e285e6b74d3ff2404c3612431a1b2c7e08,5551373,Contents | Outlays | MYEFO | FBO,inventory only; release dating and definitions require validation
+Expenses_function_raw.xlsx,a966b1fa5b6ff55dfec40f3c71eab17947e2e2d1af01fe97c1dd929e741292f3,60031,Summary_Def | Defence | Summary_Edu | Education | Summary_Hea | Health | Summary_SSec | Social Security | Summary_Pen | Pensions,inventory only; release dating and definitions require validation
+Fiscal-Balance_raw.xlsx,d4d4453cd363e2f3021f2115657efeb5f1760ff6958c67ccb49a9cb2f93bad30,19385,Contents | Fiscal Balance | MYEFO | FBO,inventory only; release dating and definitions require validation
+GDP_raw.xlsx,f86074f78cace19134e5d04b2248a1f9458a3e89af8e0e0d35c634726f67c03e,20650,Summary | Output,inventory only; release dating and definitions require validation
+GFS_revandexp.xlsx,e71a523020366558f6a9014780846cf495246ce72063ee26a2111a65745d2d9f,13192,Summary | Data | Sheet3,inventory only; release dating and definitions require validation
+Gross-Debt_raw.xlsx,d06591dc3a864fbb2049eed0cfe2f357969efa453a23e6819dc334a04b6b8c8a,23569,Contents | Gross Debt,inventory only; release dating and definitions require validation
+IPI-raw.xls,0d5ab86edd600572291cb62e998446481fe81ce0a2eaff77cfa2706c276d6336,116224,Contents | IPI Raw,selected vintage tests
+Indirect-Taxation_raw.xlsx,ba9c17de67ac4a0eac16940af1b464ef265e90b24b113296571ebfeca3477909,58041,Content | Indirect Taxation,inventory only; release dating and definitions require validation
+M1nsa-raw2.xls,fa7300c3ed05ff60e6b0e11548354578a98d0f0d6e3c52dc1e5e8a1373ed5649,154624,Contents | M1nsa Raw,inventory only; release dating and definitions require validation
+M1sa-raw1.xls,1788244e27cbe521f16e42bf7ec15957d5f048b833c2c67009e70c79a933db63,82432,Contents | M1sa Raw,inventory only; release dating and definitions require validation
+M1sa-raw3.xls,38f1d42c9787b57c53b95e961e06fe3e640d28cf4dd428b295423c186e98f747,137216,Contents | M1sa Raw,inventory only; release dating and definitions require validation
+M1sa-raw4.xls,f7bdc4a4cb20356558b746bc99e831dce40c041a66532cb31ef981df5cc5f3db,784896,Contents | M1sa Raw,inventory only; release dating and definitions require validation
+M3sa-raw1.xls,8d4eedcc3535644b2f00a620a84f5fc7393b87e37af55c5d7067d19f9cdea2f7,94208,Contents | M3sa Raw,selected vintage tests
+M3sa-raw2.xls,6a21eb57bfa15df187586b1c447e72e1632abcbbf6aee0fcd35ec24bf4f004d9,354816,Contents | M3sa Raw_1 | M3sa Raw_2 | M3sa Raw_3,selected vintage tests
+M3sa-raw3.xls,238cdbc6c00fcc296379bb3ce0897960c28ecfb4f6fab8231eed26ef7e1757dd,944128,Contents | M3sa Raw,selected vintage tests
+MBnsa-raw1.xls,b8a45dcde12dae1f895d7dd12f20f58896ae399daca38266508eff671cf7af96,181760,Contents | MBnsa Raw,inventory only; release dating and definitions require validation
+MBnsa-raw2.xls,7a650d19eec0b7cdeabbbd20573ca0c19ddf349ee32ad9cc3c232fb10d202b4e,731136,Contents | MBnsa Raw,inventory only; release dating and definitions require validation
+MPI-raw.xls,aa213a300877ede779833250e7d150cdd78e42d0d9af646c9db6cdaa80f7d696,132608,Contents | MPI Raw,selected vintage tests
+Net-Capital-Investment_raw.xlsx,e700e5dd616b4a7807dd46ca0bd89485891a78ad54549b2ac93dba185f508d7a,18449,Contents | Net Capital Investment | MYEFO | FBO,inventory only; release dating and definitions require validation
+Net-Debt_raw.xlsx,1a3955c33321fa6eaa50b0aae13e6bc28f0a1609420c87a216c7158806561198,23597,Contents | Net Debt | MYEFO | FBO,inventory only; release dating and definitions require validation
+Net-Financial-Worth_raw.xlsx,94ef0f45a83edd1d5f820b33a5ce8642f0c0c06dd6526ec121f1575f0c344501,17596,Contents | Net Financial Worth | MYEFO | FBO,inventory only; release dating and definitions require validation
+Net-Interest-Outlays_raw.xlsx,37c69c0024710550f9d38993cfce9cd12d8520613a464aa4719efad92f5c2bf5,22162,Contents | Net Interest Outlays | MYEFO | FBO,inventory only; release dating and definitions require validation
+Net-Operating-Balance_raw.xlsx,47b7ca3a33832090adde950dfdb52efcc1fea927c8b28e0afb48c642d368b9d9,16430,Contents | Net Operating Balance | MYEFO | FBO,inventory only; release dating and definitions require validation
+Net-Worth_raw.xlsx,1dd05c5ccaa19c89c05f2a64e5dc4774dc8688e5f871c5ea569479f762d22800,18499,Contents | Net Worth | MYEFO | FBO,inventory only; release dating and definitions require validation
+Public-Debt-Interest_raw.xlsx,fbb881cd40afcf3409ce68400d94e65cff07edfd80812f408a79aa36304d66c1,33055,Contents | Public Debt Interest | MYEFO | FBO | Summary Interest | Interest | Summary Debt Charges | Debt Charges,inventory only; release dating and definitions require validation
+Public-Debt_raw.xlsx,6717f6e55fb1a6ef75ced435e2a017b94946607d4a828ae20f21acc66d4f0ef4,24270,Contents | Public Debt,inventory only; release dating and definitions require validation
+REX-raw.xls,829ccd552c17d4e4725925c0d3d5e903a5aff8209d3980457c1355c89ef6887d,200192,Contents | REX Raw,selected vintage tests
+RGDP-raw.xls,7e21b8db577bdae3d2dd59b75d3264a03c677fb83dfd626715afbade8afad630,215552,Contents | RGDP Raw,selected vintage tests
+RGDPDEF-raw.xls,5ed5a8b630e7a83a4aa4f2f095df55fb411dd1725887cd81ec725f2b60193980,309760,Contents | RGDPDEF Raw,selected vintage tests
+RGFCE-raw.xls,803299f8a4e0eeddaf66ad01ebd97cf535383d25efdd3843dcbc64deae7f4e71,203776,Contents | RGFCE Raw,selected vintage tests
+RGFCF-raw.xls,ea9775aa20c3fc8d5c5cf6ef0660425e36776d65b52e7a94da8f75b94ce0a541,198656,Contents | RGFCF Raw,selected vintage tests
+RHFCE-raw.xls,31e6425313c14ff036e4e331763a2d3527d4e9f1f2e11a668b5815f860cb1dad,206848,Contents | RHFCE Raw,selected vintage tests
+RIM-raw.xls,bcad9818f9c1ba39cb94a626e8bb954ff0e07e79675206a4b33c8bed32bcb89e,200192,Contents | RIM Raw,selected vintage tests
+RINVCHI-raw.xls,abb616bf701b38b3b17f22fba513154219c18997728bc4259ec543e8cc046425,181760,Contents | RINVCHI Raw,inventory only; release dating and definitions require validation
+Receipts_raw.xlsx,4436a5b671491fd5a260baf93307aac387c523bc22332df2d727d9a74508eb87,38363,Contents | Receipts | MYEFO | FBO,inventory only; release dating and definitions require validation
+Taxation_raw.xlsx,eb4a0c1f091fb37a120109197a26d99abc710c6373d9cafd4f92af66bcc71c8c,34791,Contents | Taxation | MYEFO | FBO,inventory only; release dating and definitions require validation
+Total-Interest-Liability_raw.xlsx,4e6bba13a39826500abd9d969f1eb015dc115e432a4948fcc5c9567e54ddba55,25942,Contents | Interest Liab - Total,inventory only; release dating and definitions require validation
+URnsa-raw-M.xls,980639f3f1dfbf8c263cfdc8bb88c36ca79fd2bb5312c78e9ed35b0886864966,1393152,Contents | URnsa Raw_1 | URnsa Raw_2 | URnsa Raw_3,inventory only; release dating and definitions require validation
+URnsa-raw-Q.xls,f544d212aa9708efe7ece29117265de3fa1c89e0693f8f80688ea4358e0568ed,64512,Contents | URnsa Raw,inventory only; release dating and definitions require validation
+URsa-raw-M.xls,b0dfd5335d4b8196e3661f690f3adcdee85f7bcd44b5b1b196f04e146203e2d3,1323008,Contents | URsa Raw_1 | URsa Raw_2,selected vintage tests
+URsa-raw-Q.xls,5ae099422a065496706b50cc775476f8359fb3fa14669f0e3993bc63d73c7901,85504,Contents | URsa Raw | TLFsa Raw | UPsa Raw,inventory only; release dating and definitions require validation

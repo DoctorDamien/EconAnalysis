@@ -1,0 +1,8 @@
+{
+  "matched_n": 262,
+  "first_origin": "1993-02-02",
+  "last_origin": "2016-09-06",
+  "workbooks_used": 17,
+  "availability_rule": "first day after declared publication vintage period; actual release day not assumed",
+  "notes": "Frozen model settings; earlier publication vintages, not necessarily first-release observations; core complete matched sample; extra missing values train-only median; later period retrospective sensitivity, not untouched prospective validation."
+}

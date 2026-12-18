@@ -1,0 +1,290 @@
+[
+  {
+    "series": "cpi",
+    "reference_period": "2020-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/mar-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2020-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/jun-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2020-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2020-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/dec-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2021-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/mar-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2021-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/jun-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2021-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2021-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/dec-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2022-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/mar-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2022-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/jun-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2022-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-2022",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2022-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/dec-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2023-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/mar-2023",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2023-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/jun-2023",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2023-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-2023",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2023-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/dec-2023",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2024-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/mar-2024",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2024-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/jun-2024",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2024-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-2024",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2024-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/dec-2024",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2025-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/mar-2025",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2025-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/jun-2025",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "cpi",
+    "reference_period": "2025-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/sep-2025",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2021-03",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/mar-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2021-06",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2021-09",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2021-12",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/dec-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2022-03",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/mar-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2022-06",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/jun-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2022-09",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2023-12",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/dec-2023",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "gdp",
+    "reference_period": "2025-12",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/dec-2025",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2020-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/mar-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2020-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/jun-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2020-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/sep-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2020-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/dec-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2021-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/mar-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2021-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/jun-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2021-09",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/sep-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2021-12",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/dec-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2022-03",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/mar-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2022-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/jun-2022",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "wpi",
+    "reference_period": "2023-06",
+    "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/jun-2023",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "vacancies",
+    "reference_period": "2020-02",
+    "url": "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/feb-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "vacancies",
+    "reference_period": "2020-08",
+    "url": "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/aug-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "vacancies",
+    "reference_period": "2020-11",
+    "url": "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/nov-2020",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "vacancies",
+    "reference_period": "2021-02",
+    "url": "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/feb-2021",
+    "error": "Expected date and table columns unavailable"
+  },
+  {
+    "series": "vacancies",
+    "reference_period": "2021-05",
+    "url": "https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/may-2021",
+    "error": "Expected date and table columns unavailable"
+  }
+]
